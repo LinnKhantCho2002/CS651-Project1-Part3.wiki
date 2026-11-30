@@ -1,6 +1,6 @@
 # S3 Bucket Setup
 
-Step-by-step setup of the Part 3 static hosting bucket, with screenshots from the deployment video.
+The current site uses the university Learner Lab bucket `cs651-roomwise-lcho-fd7932e` in `us-east-1`. The steps and screenshots below document the original Part 3 deployment shown in the video.
 
 ## 1. Create the bucket
 
@@ -60,7 +60,7 @@ visible in the address bar:
 
 ![Site live](https://github.com/LinnKhantCho2002/CS651-Project1-Part3/raw/main/screenshots/07-site-live.jpg)
 
-**Live URL:** http://cs651-project1-part3-roomwise-20261005-ppatel-v2.s3-website-us-east-1.amazonaws.com
+**Live URL:** http://cs651-roomwise-lcho-fd7932e.s3-website-us-east-1.amazonaws.com/
 
 ## Issues hit
 
